@@ -1,0 +1,44 @@
+body {
+    background-color: black;
+}
+
+h1 {
+    color: white;
+}
+h2 {
+    color: white;
+}
+h3 {
+    color: white;
+}
+
+li {
+    color: white;
+}
+
+img {
+    width: 450px;
+    height: 250px;
+}
+
+td {
+    color: white;
+    padding: 10px;
+}
+
+table {
+}
+
+p {
+    font-size: 20px;
+}
+.arriba {
+    background-color: red;
+}
+.medio {
+    background-color: yellow;
+}
+.abajo {
+    background-color:green;
+}
+
